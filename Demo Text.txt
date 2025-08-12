@@ -1,1 +1,3 @@
 Demo text file
+
+This is a test to merge into feature
